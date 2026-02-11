@@ -1,0 +1,472 @@
+/* === Reset & Base === */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.7;
+  color: #2d3436;
+  background: #f8f9fa;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* === Navigation === */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e9ecef;
+  padding: 0 24px;
+}
+
+.nav-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 56px;
+  overflow-x: auto;
+}
+
+.nav-logo {
+  font-weight: 700;
+  color: #7B68EE;
+  font-size: 15px;
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #636e72;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  background: #f0edff;
+  color: #7B68EE;
+}
+
+/* === Hero === */
+.hero {
+  background: linear-gradient(135deg, #7B68EE 0%, #9B8FFF 50%, #B8ADFF 100%);
+  color: white;
+  text-align: center;
+  padding: 80px 24px 60px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  opacity: 0.92;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* === Main Content === */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+/* === Step Card === */
+.step-card {
+  background: white;
+  border-radius: 12px;
+  border-left: 4px solid #7B68EE;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 36px 40px;
+  margin-bottom: 32px;
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.step-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #7B68EE;
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.step-header h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2d3436;
+}
+
+.step-card p {
+  margin-bottom: 14px;
+  color: #4a5568;
+}
+
+.step-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 24px 0 10px;
+  color: #2d3436;
+}
+
+/* === Species Cards === */
+.species-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.species-card {
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.species-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.species-card p {
+  font-size: 0.88rem;
+  margin-bottom: 0;
+}
+
+.species-setosa {
+  background: #ffeaea;
+  border: 2px solid #e74c3c;
+}
+.species-setosa h4 { color: #c0392b; }
+
+.species-versicolor {
+  background: #eafff0;
+  border: 2px solid #2ecc71;
+}
+.species-versicolor h4 { color: #27ae60; }
+
+.species-virginica {
+  background: #eaf0ff;
+  border: 2px solid #3498db;
+}
+.species-virginica h4 { color: #2980b9; }
+
+/* === Data Table === */
+.data-table-wrapper {
+  overflow-x: auto;
+  margin: 20px 0;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.data-table th {
+  background: #7B68EE;
+  color: white;
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.data-table td {
+  padding: 8px 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.data-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.data-table tr:hover {
+  background: #f0edff;
+}
+
+/* === Plot Images === */
+.plot-wrapper {
+  margin: 24px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.plot-wrapper img {
+  width: 100%;
+}
+
+.plot-caption {
+  font-size: 0.85rem;
+  color: #636e72;
+  text-align: center;
+  padding: 10px;
+  background: #fafafa;
+  border-top: 1px solid #eee;
+}
+
+/* === K-Means Steps === */
+.kmeans-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.kmeans-step {
+  background: #f8f7ff;
+  border: 1px solid #e0dcff;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.kmeans-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: #7B68EE;
+  color: white;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.kmeans-step h4 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  color: #5a4fcf;
+}
+
+.kmeans-step p {
+  font-size: 0.88rem;
+  margin-bottom: 0;
+  color: #636e72;
+}
+
+/* === Result Highlight === */
+.result-box {
+  background: linear-gradient(135deg, #e6ffed 0%, #d4f5e0 100%);
+  border: 2px solid #2ecc71;
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  margin: 24px 0;
+}
+
+.result-number {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #27ae60;
+  line-height: 1;
+}
+
+.result-label {
+  font-size: 1.1rem;
+  color: #2d3436;
+  margin-top: 6px;
+}
+
+/* === Callout / Question Box === */
+.callout {
+  border-left: 4px solid #f1c40f;
+  background: #fffef5;
+  border-radius: 0 10px 10px 0;
+  padding: 18px 22px;
+  margin: 20px 0;
+}
+
+.callout h4 {
+  font-size: 0.95rem;
+  color: #f39c12;
+  margin-bottom: 8px;
+}
+
+.callout ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.callout li {
+  font-size: 0.92rem;
+  color: #4a5568;
+  margin-bottom: 4px;
+}
+
+/* === Code Blocks === */
+pre[class*="language-"] {
+  border-radius: 10px;
+  margin: 16px 0;
+  font-size: 0.88rem;
+}
+
+code {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+}
+
+:not(pre) > code {
+  background: #f0edff;
+  color: #5a4fcf;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+/* === Download Button === */
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #7B68EE;
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s;
+  margin-top: 10px;
+}
+
+.download-btn:hover {
+  background: #6a58dd;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(123, 104, 238, 0.35);
+}
+
+/* === Conclusion === */
+.conclusion {
+  background: linear-gradient(135deg, #f8f7ff 0%, #f0edff 100%);
+  border-radius: 12px;
+  padding: 36px 40px;
+  text-align: center;
+  margin-top: 32px;
+}
+
+.conclusion h2 {
+  font-size: 1.5rem;
+  color: #7B68EE;
+  margin-bottom: 12px;
+}
+
+.conclusion p {
+  color: #4a5568;
+  max-width: 600px;
+  margin: 0 auto 10px;
+}
+
+.learnings {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.learning-item {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #2d3436;
+  flex: 0 1 200px;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 32px 24px;
+  color: #b2bec3;
+  font-size: 0.85rem;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .step-card {
+    padding: 24px 20px;
+  }
+
+  .species-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kmeans-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .learnings {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-inner {
+    gap: 4px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}
